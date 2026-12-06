@@ -1,0 +1,23 @@
+{
+  "client_id": "https://vhailors.github.io/tangem-mcp-probe-2/oauth-client3.json",
+  "token_endpoint_auth_method": "private_key_jwt",
+  "token_endpoint_auth_signing_alg": "ES256",
+  "jwks": {
+    "keys": [
+      {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "L6Cl5iB5CYrbORy3MBU1D4GmDQkVlLp_xBT65m-qba4",
+        "y": "ZgpykPSVJ4kiM3u_84CgJr4ZhNNU1dhjXR0__zWTYm0",
+        "use": "sig",
+        "alg": "ES256",
+        "kid": "rc3-1"
+      }
+    ]
+  },
+  "grant_types": [
+    "client_credentials"
+  ],
+  "response_types": [],
+  "client_name": "redcat iso probe 3"
+}
