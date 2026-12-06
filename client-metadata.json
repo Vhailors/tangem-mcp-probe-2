@@ -1,0 +1,18 @@
+{
+  "client_id": "https://vhailors.github.io/tangem-mcp-probe-2/client-metadata.json",
+  "client_name": "Tangem Wallet Command Probe 2",
+  "redirect_uris": [
+    "https://vhailors.github.io/tangem-mcp-probe-2/callback.html",
+    "http://127.0.0.1:8787/oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "software_id": "tangem-wallet-command",
+  "software_version": "1.1.0"
+}
